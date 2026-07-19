@@ -1,0 +1,18 @@
+These are some ideas I've had since 2023. I want to brain storm with you to make a coherent narrative and also to consolidate my thoughts in hope that what I consider may be useful for someone else. Ultimately I want this to be a website that someone can peruse and read. Further, I may want to develop the concept more.
+
+I enjoy MMOs and video games. For a large part of my teenage to young adult years, I was enamored greatly by warframe and want to use related ontologies and concepts to help frame out some of my ideas.
+
+I've never actually played Warframe consecutively, I would play it when Army ended and I wasn't yet in university.
+I put the game down because I ran into limits on warframe slots and weapon slots.
+Entering my freshman year of university I found friends who also played the game.
+It was only at the end of sophomore year that I realized you can "earn" platinum, the real life currency by trading with other players.
+
+This ignited an excitement in me to find the fastest path to make platinum and improve my game experience.
+
+Famously there are these warframe relic runs that I would do. You get relics from doing different sorties or missions, and during certain unvaults when prime versions of warframes became available again, you could get those relics for a limited period. People would speculate and inflate the price of vaulted warframes and relics. As a player who comes in sporadically, you'll learn that you will own pieces of warframe parts that are not valued in one time point, but very expensive in another. Then comes the value chain, coordinating parties with people who also owned vaulted relics and doing relic runs. Sometimes all 4 players would host a vaulted relic and run together. Other times only 1 of the 4 players would use a vaulted relic and we would want the materials from it, whether bronze, silver or gold. Evidently the hardest difficulty relic runs would yield the most money, but if you're an end-game warframe player Lith, Meso, Neo and Axi feel like the same level of difficulty (same clear time).
+
+I take a pause here because I want to draw analogies between warframe and real life. "End-game warframe" players are sorta like PhD holders or really smart people. Obviously publishing papers is hard, but it is not much harder than doing dev-ops work or other things we consider mundane. In some sense, the smartest people have a method to handle impossible standard difficulties that others can't take on. This is the unique selling angle and where they can make the most money for their skills.
+
+But more on this, what makes power/skills analogous is that the more they develop it, the higher their earning potential. A warframe player who can actively unlock vaulted relics to get vaulted parts to sell for higher platinum values can upgrade the strength of his account to buy better mods, and in turn farm harder new content that the devs release that the player base can't handle. Some of these take skill like eidolon hunts (which I never got good at). They are also able to "carry" new players and help them get experience and power, much like how attribution authorship works in some academic circles for publications where an intern or undergraduate gets a paper for less/no work. Ultimately, performance is built off the mods you acquire and piloting skill as a player.
+
+Please brainstorm these ideas with me and help me develop coherent ideas, and build a website that I would put on GitHub pages and then Netlify so that everyone with an overlapping interest in games (not just warframe in general) and financial/academic or more mainstream success (not limited to publishing) benefit from a similar mentality shift.
